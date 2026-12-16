@@ -20,54 +20,6 @@ RRULE:FREQ=YEARLY;INTERVAL=1;BYDAY=-1SU;BYMONTH=3
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-DESCRIPTION:\n________________________________________________________________________________\nMicrosoft Teams-vergadering\nDeelnemen: https://teams.microsoft.com/meet/3156978747379751?p=WTiQtaIffPgg23HADm\nVergadering-id: 315 697 874 737 975 1\nWachtwoordcode: gr3fn322\n________________________________\nHeeft u hulp nodig?<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FJoinTeamsMeeting%3Fomkt%3Dnl-NL&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7Cb4c248f3d5444f05e42a08df3f16791f%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639299037896345363%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=B3%2B9TsU2UUWA0k5pKYFoBi8vJfwDnAMad01MQMEbIy4%3D&reserved=0> | Systeemreferentie<https://teams.microsoft.com/l/meetup-join/19%3ameeting_YWQ4ZTkxY2UtNGZmNC00NTYzLWI1MzUtMGYxNDg3NWRlODI3%40thread.v2/0?context=%7b%22Tid%22%3a%223fe99b51-e7b8-4586-ac15-d51c0df4d4a4%22%2c%22Oid%22%3a%22f86e2f98-b5bf-4640-8742-69755b918518%22%7d>\nInbellen via telefoon\n+31 20 258 8508\,\,266135234#<tel:+31202588508\,\,266135234#> Nederland\, Amsterdam\nEen lokaal nummer zoeken<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdialin.teams.cloud.microsoft%2F043d25bb-1959-4402-8a7b-c3a881fc259a%3Fid%3D266135234&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7Cb4c248f3d5444f05e42a08df3f16791f%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639299037896535368%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=q2pLaQsdEfDEh6I78%2BsBYX%2BOk9HWWzSSaM6NMURbp5k%3D&reserved=0>\nTelefonische vergadering-id: 266 135 234#\nVoor organisatoren: Vergaderopties<https://teams.microsoft.com/meetingOptions/?organizerId=f86e2f98-b5bf-4640-8742-69755b918518&tenantId=3fe99b51-e7b8-4586-ac15-d51c0df4d4a4&threadId=19_meeting_YWQ4ZTkxY2UtNGZmNC00NTYzLWI1MzUtMGYxNDg3NWRlODI3@thread.v2&messageId=0&language=nl-NL> | Pincode voor inbellen opnieuw instellen<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdialin.teams.cloud.microsoft%2Fusp%2Fpstnconferencing&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7Cb4c248f3d5444f05e42a08df3f16791f%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639299037896553880%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=EqQ5q%2BHqBEJhNmmOkAEDMlwJ19gcfvh2yCiecMFXGNI%3D&reserved=0>\n________________________________________________________________________________\n
-UID:040000008200E00074C5B7101A82E008000000004F53E654FF70DD010000000000000000100000008A09624335EC294AA04B8704CF73F01E
-SUMMARY:Florence / Lars
-DTSTART;TZID=W. Europe Standard Time:20261116T130000
-DTEND;TZID=W. Europe Standard Time:20261116T150000
-CLASS:PUBLIC
-PRIORITY:5
-DTSTAMP:20261216T164533Z
-TRANSP:OPAQUE
-STATUS:CONFIRMED
-SEQUENCE:1
-LOCATION:Vergaderruimte 1.10 (gebouw D\, 1e verdieping)\;  utrecht
-X-MICROSOFT-CDO-APPT-SEQUENCE:1
-X-MICROSOFT-CDO-BUSYSTATUS:TENTATIVE
-X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
-X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
-X-MICROSOFT-CDO-IMPORTANCE:1
-X-MICROSOFT-CDO-INSTTYPE:0
-X-MICROSOFT-DONOTFORWARDMEETING:FALSE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
-X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:\n\n________________________________________________________________________________\nMicrosoft Teams-vergadering\nDeelnemen: https://teams.microsoft.com/meet/3171967890208555?p=V2MVTbLzS0CMZGr4LO\nVergadering-id: 317 196 789 020 855 5\nWachtwoordcode: oK6oJ9aw\n________________________________\nHeeft u hulp nodig?<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FJoinTeamsMeeting%3Fomkt%3Dnl-NL&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7C06aa71bbc9924df510cd08df3f31b127%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639299154841421360%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Ra5zaPomD9ZD%2BRKv9gfOY5Tq1yGrJvZO5qHV%2B307l20%3D&reserved=0> | Systeemreferentie<https://teams.microsoft.com/l/meetup-join/19%3ameeting_NWYxMDA1ZDYtZjc4Mi00M2NkLWI0MGItODBhMTNjMTU2NmUz%40thread.v2/0?context=%7b%22Tid%22%3a%223fe99b51-e7b8-4586-ac15-d51c0df4d4a4%22%2c%22Oid%22%3a%22e16f1a49-2589-4ebc-a36e-8ff5f0705275%22%7d>\nVoor organisatoren: Vergaderopties<https://teams.microsoft.com/meetingOptions/?organizerId=e16f1a49-2589-4ebc-a36e-8ff5f0705275&tenantId=3fe99b51-e7b8-4586-ac15-d51c0df4d4a4&threadId=19_meeting_NWYxMDA1ZDYtZjc4Mi00M2NkLWI0MGItODBhMTNjMTU2NmUz@thread.v2&messageId=0&language=nl-NL>\n________________________________________________________________________________\n
-UID:040000008200E00074C5B7101A82E008000000004F87178B1A71DD010000000000000000100000008C0F72858B57D04CB865F8FAE2757648
-SUMMARY:Lars Otsen Florence / Lars
-DTSTART;TZID=W. Europe Standard Time:20261116T130000
-DTEND;TZID=W. Europe Standard Time:20261116T150000
-CLASS:PUBLIC
-PRIORITY:5
-DTSTAMP:20261216T164533Z
-TRANSP:OPAQUE
-STATUS:CONFIRMED
-SEQUENCE:1
-LOCATION:Vergaderruimte 1.10 (gebouw D\, 1e verdieping)\;  utrecht
-X-MICROSOFT-CDO-APPT-SEQUENCE:1
-X-MICROSOFT-CDO-BUSYSTATUS:TENTATIVE
-X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
-X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
-X-MICROSOFT-CDO-IMPORTANCE:1
-X-MICROSOFT-CDO-INSTTYPE:0
-X-MICROSOFT-DONOTFORWARDMEETING:FALSE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
-X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:\n
 RRULE:FREQ=WEEKLY;UNTIL=20270615T220000Z;INTERVAL=1;BYDAY=WE;WKST=SU
 UID:040000008200E00074C5B7101A82E008000000002649A829E20EDD01000000000000000010000000072F6E2AD1CA5943805A00BAFF4CD845
@@ -76,36 +28,11 @@ DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 SEQUENCE:1
 X-MICROSOFT-CDO-APPT-SEQUENCE:1
-X-MICROSOFT-CDO-BUSYSTATUS:FREE
-X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
-X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
-X-MICROSOFT-CDO-IMPORTANCE:1
-X-MICROSOFT-CDO-INSTTYPE:1
-X-MICROSOFT-DONOTFORWARDMEETING:FALSE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
-X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:\n
-RRULE:FREQ=WEEKLY;UNTIL=20270615T220000Z;INTERVAL=2;BYDAY=WE;WKST=SU
-UID:040000008200E00074C5B7101A82E008000000000BF573B4E10EDD0100000000000000001000000011FF3617E1DD004FB64D12D596C90944
-SUMMARY:Locatie Zwolle
-DTSTART;VALUE=DATE:20261118
-DTEND;VALUE=DATE:20261119
-CLASS:PUBLIC
-PRIORITY:5
-DTSTAMP:20261216T164533Z
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-SEQUENCE:7
-LOCATION:Zwolle
-X-MICROSOFT-CDO-APPT-SEQUENCE:7
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
 X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
@@ -125,7 +52,7 @@ DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 SEQUENCE:7
@@ -142,6 +69,31 @@ X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
 X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:\n
+RRULE:FREQ=WEEKLY;UNTIL=20270615T220000Z;INTERVAL=2;BYDAY=WE;WKST=SU
+UID:040000008200E00074C5B7101A82E008000000000BF573B4E10EDD0100000000000000001000000011FF3617E1DD004FB64D12D596C90944
+SUMMARY:Locatie Zwolle
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+CLASS:PUBLIC
+PRIORITY:5
+DTSTAMP:20261216T234747Z
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+SEQUENCE:7
+LOCATION:Zwolle
+X-MICROSOFT-CDO-APPT-SEQUENCE:7
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:1
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:\n\nVerzonden vanaf Outlook voor Android<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FAAb9ysg&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7C1ceee14c536c401fa4dc08df43dea7cc%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639304295720474482%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=DEkZgYAwcaPJGDXG6qqRWmah53UvJPWPVNMWUUHRH9I%3D&reserved=0>\n________________________________\nFrom: Brenda Dannijs | Wyzer\nSent: Thursday\, 22 October 2026 16:29:49\nTo: Brenda Dannijs | Wyzer <BDannijs@wyzer.nl>\; Isa Jansen of Lorkeers | Wyzer <ijansenoflorkeers@wyzer.nl>\; Mearedith Alberga | Wyzer <malberga@wyzer.nl>\; Leander Ernst <lernst@wyzer.nl>\; Maartje Damen | Wyzer <mhdamen@wyzer.nl>\; Sophie Laarman | Wyzer <slaarman@Wyzer.nl>\; Marija Scheeve | Wyzer <mscheeve@Wyzer.nl>\; Marc Voorberg | Wyzer <mvoorberg@Wyzer.nl>\; Robin Brouwer | Wyzer <rbrouwer@Wyzer.nl>\; Erik Jan Bult | Wyzer <ejbult@wyzer.nl>\; Jesse Herrmann | Wyzer <JHerrmann@Wyzer.nl>\; Erwin Riedstra | Wyzer <eriedstra@Wyzer.nl>\; Meisje Meijer | Wyzer <mmeijer@Wyzer.nl>\; Shahrzad Vos | Wyzer <svos@Wyzer.nl>\; Pieter-Cees Drooger | Wyzer <pdrooger@Wyzer.nl>\; Christian van Deijzen | Wyzer <cvdeijzen@Wyzer.nl>\; René Glasbeek | Wyzer <rglasbeek@wyzer.nl>\; Daan Steen | Wyzer <dsteen@Wyzer.nl>\; Stephanie Buiting | Wyzer <sbuiting@Wyzer.nl>\; Lara Verheugen | Wyzer <lverheugen@Wyzer.nl>\; Lars Otsen <LOtsen@Wyzer.nl>\; Henk-Jan Alting | Wyzer <halting@wyzer.nl>\; Wilfried de Jong | Wyzer <W.dJong@Wyzer.nl>\; Harald Versteeg <harald.versteeg@debouwcampus.nl>\nCc: Astrid Leermakers-Römkens | Wyzer <aleermakers@wyzer.nl>\; Bult\, HJS (Erik Jan) <hjs.bult@lelystad.nl>\; Wyzer Advies Ruimte <wyzeradviesruimte@wyzer.nl>\nSubject: Bijeenkomst Bouwcampus\; Welke keuzes moeten we vandaag durven maken om Nederland morgen leefbaar te houden?\nWhen: woensdag 18 november 2026 09:00-12:00.\nWhere: Newpublic Amersfoort\n\n\nBeste collega's\,\n\nHierbij meer informatie over de brainstormochtend op woensdag 18 september. Op die ochtend komt Harald Versteeg van de Bouwcampus\, https://debouwcampus.nl/<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdebouwcampus.nl%2F&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7C1ceee14c536c401fa4dc08df43dea7cc%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639304295720493809%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=GdXYD2W%2F0rD2BEQT9K1jjkXx%2BVUe4jMaCWI%2FuB3oK3M%3D&reserved=0>\n\nDe Bouwcampus jaagt transities aan binnen drie complexe\, urgente maatschappelijke opgaven. Harald wil graag kennismaken met het team en ook een challenge met elkaar bespreken.\n\n\n\nDe uitdagingen in de fysieke leefomgeving worden steeds groter. Maar wie neemt eigenlijk de regie?\n\n\n\nNederland staat voor grote transities. We willen woningen bouwen\, onze infrastructuur onderhouden\, verduurzamen en tegelijkertijd onze leefomgeving bereikbaar en toekomstbestendig houden. Maar de beschikbare ruimte\, middelen en capaciteit zijn beperkt.\n\nDaarom dagen we jullie uit met de volgende stelling:\n\n\n\n"We kunnen de grote maatschappelijke opgaven niet meer afzonderlijk oplossen. Zonder gezamenlijke regie en scherpe keuzes loopt Nederland vast."\n\n\n\nOp woensdag 18 november 2026 gaan we hierover met elkaar in gesprek\, onder begeleiding van Harald Versteeg van De Bouwcampus.\n\n\n\nHarald neemt ons mee in de belangrijkste transities binnen de sector. Vervolgens gaan we in kleinere groepen aan de slag met actuele vraagstukken:\n\n  *   Hoe verdelen we de schaarse ruimte\, middelen en capaciteit?\n  *   Hoe houden we onze infrastructuur toekomstbestendig als iedere overheid afzonderlijk keuzes maakt?\n  *   Wie neemt de regie bij het realiseren van nieuwe\, goed functionerende wijken?\n  *   En vooral: welke rol kunnen wij als professionals hierin spelen?\n\n\n\nHet wordt geen bijeenkomst waarin we alleen luisteren\, maar juist een interactieve sessie waarin we elkaar uitdagen\, ideeën uitwisselen en nieuwe inzichten opdoen.\n\nOnze challenge aan jou: Denk vooraf alvast na over de vraag: Welke keuzes moeten we vandaag durven maken om Nederland morgen leefbaar te houden?\n\n\n\nWe starten om 9.30 uur\, inloop is vanaf 9.00 uur tot maximaal 12.00 uur.\n\nAls je daarna wilt werken bij Newpublic\, geef het dan even aan bij mij.\n\n\n\nWe kijken uit naar een inspirerende bijeenkomst!\n\nIk hoor graag wie erbij zijn.\n\n\n\nBrenda Dannijs\n\nAdviseur publieke sector\n\n\n\n[Afbeelding met tekst\, teken  Automatisch gegenereerde beschrijving]<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwyzer.nl%2F&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7C1ceee14c536c401fa4dc08df43dea7cc%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639304295720508016%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=dxKiDcNK1O3PAlqSffSvsAiakWlV2kb5CJwerfj0BGQ%3D&reserved=0>\n\nbdannijs@wyzer.nl<mailto:bdannijs@wyzer.nl>\n06 22 09 11 17\n\n[cid:image002.png@01DD6241.7D23AFF0]<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Felly-de-groot%2F&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7C1ceee14c536c401fa4dc08df43dea7cc%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639304295720518964%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=b115SiwXnnZ0CWzfWCWcgwdsl4zPd%2FQiQ4bPheUOe3M%3D&reserved=0>\n\nHerculesplein 88\, 3584 AA Utrecht | wyzer.nl<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.wyzer.nl%2F&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7C1ceee14c536c401fa4dc08df43dea7cc%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639304295720529436%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Eo8YHlwuyDNci%2BsU%2B5GKTnTRJlKhu0G%2F9MgxmY6Rfoo%3D&reserved=0>\nUtrechtseweg 12\, 3811 NB Amersfoort | newpublic.nl<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.newpublic.nl%2F&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7C1ceee14c536c401fa4dc08df43dea7cc%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639304295720539968%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Gl9OH%2FmQEstquJ3vjFlTPZshiqDDzboDO9edjQWGfQc%3D&reserved=0>\n\n[cid:image003.png@01DD6241.7D23AFF0]\n\n\n\n________________________________________________________________________________\n\nMicrosoft Teams-vergadering\n\nDeelnemen: https://teams.microsoft.com/meet/3839149854660145?p=EtwHVhOZxBJUoKghAP\n\nVergadering-id: 383 914 985 466 014 5\n\nWachtwoordcode: gi3d8WN3\n\n________________________________\n\nHeeft u hulp nodig?<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FJoinTeamsMeeting%3Fomkt%3Dnl-NL&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7C1ceee14c536c401fa4dc08df43dea7cc%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639304295720550176%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=oZYiShVmRunN07DqRQ1k73FrMAN26%2Bz0i8Al%2F5CyHDg%3D&reserved=0> | Systeemreferentie<https://teams.microsoft.com/l/meetup-join/19%3ameeting_YzdiNzk4NmYtMmIzYy00ZmRlLWIxZTQtMWIyODZlMjY3YjEx%40thread.v2/0?context=%7b%22Tid%22%3a%223fe99b51-e7b8-4586-ac15-d51c0df4d4a4%22%2c%22Oid%22%3a%222a166283-a042-485a-869a-28e7066b7834%22%7d>\n\nInbellen via telefoon\n\n+31 20 258 8508\,\,186822673#<tel:+31202588508\,\,186822673> Nederland\, Amsterdam\n\nEen lokaal nummer zoeken<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdialin.teams.cloud.microsoft%2F043d25bb-1959-4402-8a7b-c3a881fc259a%3Fid%3D186822673&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7C1ceee14c536c401fa4dc08df43dea7cc%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639304295720560216%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=cW0wOZKklY2BhQyQ6T7MzTvrm4AwqQiTbtX7MFZAAzA%3D&reserved=0>\n\nTelefonische vergadering-id: 186 822 673#\n\nVoor organisatoren: Vergaderopties<https://teams.microsoft.com/meetingOptions/?organizerId=2a166283-a042-485a-869a-28e7066b7834&tenantId=3fe99b51-e7b8-4586-ac15-d51c0df4d4a4&threadId=19_meeting_YzdiNzk4NmYtMmIzYy00ZmRlLWIxZTQtMWIyODZlMjY3YjEx@thread.v2&messageId=0&language=nl-NL> | Pincode voor inbellen opnieuw instellen<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdialin.teams.cloud.microsoft%2Fusp%2Fpstnconferencing&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7C1ceee14c536c401fa4dc08df43dea7cc%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639304295720570183%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2FWoQnNUgNf%2B4SkQ6%2F2oe%2FYFjuGOGNlb3lxFSNtSDnj4%3D&reserved=0>\n\n________________________________________________________________________________\n\n\n
 UID:040000008200E00074C5B7101A82E008000000009029F1C5B955DD010000000000000000100000006216765208756E46A31B65DE7E7F3AF5
 SUMMARY:Bijeenkomst Bouwcampus\; Welke keuzes moeten we vandaag durven maken om Nederland morgen leefbaar te houden?
@@ -149,7 +101,7 @@ DTSTART;TZID=W. Europe Standard Time:20261118T090000
 DTEND;TZID=W. Europe Standard Time:20261118T120000
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 SEQUENCE:1
@@ -174,7 +126,7 @@ DTSTART;TZID=W. Europe Standard Time:20261118T103000
 DTEND;TZID=W. Europe Standard Time:20261118T120000
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 SEQUENCE:4
@@ -199,7 +151,7 @@ DTSTART;TZID=W. Europe Standard Time:20261118T103000
 DTEND;TZID=W. Europe Standard Time:20261118T120000
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 SEQUENCE:4
@@ -223,7 +175,7 @@ DTSTART;TZID=W. Europe Standard Time:20261118T130000
 DTEND;TZID=W. Europe Standard Time:20261118T140000
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 SEQUENCE:0
@@ -248,7 +200,7 @@ DTSTART;TZID=W. Europe Standard Time:20261118T130000
 DTEND;TZID=W. Europe Standard Time:20261118T170000
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 SEQUENCE:0
@@ -273,7 +225,7 @@ DTSTART;TZID=W. Europe Standard Time:20261120T140000
 DTEND;TZID=W. Europe Standard Time:20261120T144500
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 SEQUENCE:2
@@ -298,7 +250,7 @@ DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 SEQUENCE:10
@@ -323,7 +275,7 @@ DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 SEQUENCE:11
@@ -348,7 +300,7 @@ DTSTART;TZID=W. Europe Standard Time:20261125T090000
 DTEND;TZID=W. Europe Standard Time:20261125T093000
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 SEQUENCE:2
@@ -373,7 +325,7 @@ DTSTART;TZID=W. Europe Standard Time:20261125T090000
 DTEND;TZID=W. Europe Standard Time:20261125T093000
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 SEQUENCE:1
@@ -397,7 +349,7 @@ DTSTART;TZID=W. Europe Standard Time:20261125T091500
 DTEND;TZID=W. Europe Standard Time:20261125T191500
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 SEQUENCE:4
@@ -421,7 +373,7 @@ DTSTART;TZID=W. Europe Standard Time:20261125T100000
 DTEND;TZID=W. Europe Standard Time:20261125T163000
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 SEQUENCE:1
@@ -445,7 +397,7 @@ DTSTART;TZID=W. Europe Standard Time:20261125T100000
 DTEND;TZID=W. Europe Standard Time:20261125T163000
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 SEQUENCE:1
@@ -470,7 +422,7 @@ DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 SEQUENCE:7
@@ -495,38 +447,12 @@ DTSTART;TZID=W. Europe Standard Time:20261202T090000
 DTEND;TZID=W. Europe Standard Time:20261202T170000
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 SEQUENCE:1
 LOCATION:Wyzer Zwolle (Burgemeester Roelenweg 13\, 3C\, 8021 EV Zwolle Overijssel\, Nederland)
 X-MICROSOFT-CDO-APPT-SEQUENCE:1
-X-MICROSOFT-CDO-BUSYSTATUS:TENTATIVE
-X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
-X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
-X-MICROSOFT-CDO-IMPORTANCE:1
-X-MICROSOFT-CDO-INSTTYPE:1
-X-MICROSOFT-DONOTFORWARDMEETING:FALSE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
-X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:\n________________________________________________________________________________\nMicrosoft Teams-vergadering\nDeelnemen: https://teams.microsoft.com/meet/386218705211161?p=EFq7bQrrciB94kzXKR\nVergadering-id: 386 218 705 211 161\nWachtwoordcode: 4j97WN2K\n________________________________\nHeeft u hulp nodig?<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FJoinTeamsMeeting%3Fomkt%3Dnl-NL&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7Cc70607c283ae4d71711508df4c69958d%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639313688488964925%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=0gs2sNtG6vwDBTp5OmVJIWJRH3h%2B6ZZYzXJhiIIuj0I%3D&reserved=0> | Systeemreferentie<https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZGEyMTRiMWUtY2QwMC00MGVkLWIxNjUtZWI4M2FjMzQyZDA1%40thread.v2/0?context=%7b%22Tid%22%3a%223fe99b51-e7b8-4586-ac15-d51c0df4d4a4%22%2c%22Oid%22%3a%22566109d8-2392-4aee-8477-e9bc8d51ce36%22%7d>\nVoor organisatoren: Vergaderopties<https://teams.microsoft.com/meetingOptions/?organizerId=566109d8-2392-4aee-8477-e9bc8d51ce36&tenantId=3fe99b51-e7b8-4586-ac15-d51c0df4d4a4&threadId=19_meeting_ZGEyMTRiMWUtY2QwMC00MGVkLWIxNjUtZWI4M2FjMzQyZDA1@thread.v2&messageId=0&language=nl-NL>\n________________________________________________________________________________\n\n
-RRULE:FREQ=WEEKLY;UNTIL=20270616T083000Z;INTERVAL=4;BYDAY=WE;WKST=SU
-EXDATE;TZID=W. Europe Standard Time:20261230T103000
-UID:040000008200E00074C5B7101A82E0080000000032DC73135D4BDD010000000000000000100000007C3D47E10F832B41BB195DE26E93D047
-SUMMARY:Atelieroverleg WAR
-DTSTART;TZID=W. Europe Standard Time:20261202T103000
-DTEND;TZID=W. Europe Standard Time:20261202T120000
-CLASS:PUBLIC
-PRIORITY:5
-DTSTAMP:20261216T164533Z
-TRANSP:OPAQUE
-STATUS:CONFIRMED
-SEQUENCE:8
-LOCATION:Zwolle (zaal Job Drijber/Hans Roelen)
-X-MICROSOFT-CDO-APPT-SEQUENCE:8
 X-MICROSOFT-CDO-BUSYSTATUS:TENTATIVE
 X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
 X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
@@ -546,7 +472,7 @@ DTSTART;TZID=W. Europe Standard Time:20261202T103000
 DTEND;TZID=W. Europe Standard Time:20261202T120000
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 SEQUENCE:9
@@ -563,6 +489,32 @@ X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
 X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:\n________________________________________________________________________________\nMicrosoft Teams-vergadering\nDeelnemen: https://teams.microsoft.com/meet/386218705211161?p=EFq7bQrrciB94kzXKR\nVergadering-id: 386 218 705 211 161\nWachtwoordcode: 4j97WN2K\n________________________________\nHeeft u hulp nodig?<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FJoinTeamsMeeting%3Fomkt%3Dnl-NL&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7Cc70607c283ae4d71711508df4c69958d%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639313688488964925%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=0gs2sNtG6vwDBTp5OmVJIWJRH3h%2B6ZZYzXJhiIIuj0I%3D&reserved=0> | Systeemreferentie<https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZGEyMTRiMWUtY2QwMC00MGVkLWIxNjUtZWI4M2FjMzQyZDA1%40thread.v2/0?context=%7b%22Tid%22%3a%223fe99b51-e7b8-4586-ac15-d51c0df4d4a4%22%2c%22Oid%22%3a%22566109d8-2392-4aee-8477-e9bc8d51ce36%22%7d>\nVoor organisatoren: Vergaderopties<https://teams.microsoft.com/meetingOptions/?organizerId=566109d8-2392-4aee-8477-e9bc8d51ce36&tenantId=3fe99b51-e7b8-4586-ac15-d51c0df4d4a4&threadId=19_meeting_ZGEyMTRiMWUtY2QwMC00MGVkLWIxNjUtZWI4M2FjMzQyZDA1@thread.v2&messageId=0&language=nl-NL>\n________________________________________________________________________________\n\n
+RRULE:FREQ=WEEKLY;UNTIL=20270616T083000Z;INTERVAL=4;BYDAY=WE;WKST=SU
+EXDATE;TZID=W. Europe Standard Time:20261230T103000
+UID:040000008200E00074C5B7101A82E0080000000032DC73135D4BDD010000000000000000100000007C3D47E10F832B41BB195DE26E93D047
+SUMMARY:Atelieroverleg WAR
+DTSTART;TZID=W. Europe Standard Time:20261202T103000
+DTEND;TZID=W. Europe Standard Time:20261202T120000
+CLASS:PUBLIC
+PRIORITY:5
+DTSTAMP:20261216T234747Z
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+SEQUENCE:8
+LOCATION:Zwolle (zaal Job Drijber/Hans Roelen)
+X-MICROSOFT-CDO-APPT-SEQUENCE:8
+X-MICROSOFT-CDO-BUSYSTATUS:TENTATIVE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:1
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Dag allen\,\n\nHierbij de uitnodiging voor de komende thuiskomdag met een minicursus gegeven door onze collega Erwin Riedstra. Erwin heeft voor de gemeente Zutphen een rapport opgeleverd en vertelt ons hier graag meer over! Leer te herkennen waar processen vastlopen en maak als consultent en adviseur het verschil.\n\nDeze editie vindt weer plaats op ons kantoor in Zwolle.\n\nGraag tot dan!\n\nGroet\,\nSimone\n
 UID:040000008200E00074C5B7101A82E008000000002447A1A00B7CDD01000000000000000010000000836A074C5355C44585D408FFBCF9003C
 SUMMARY:Minicursus: Achter de schermen van de organisatie
@@ -570,36 +522,12 @@ DTSTART;TZID=W. Europe Standard Time:20261202T120000
 DTEND;TZID=W. Europe Standard Time:20261202T130000
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 SEQUENCE:1
 LOCATION:Wyzer Zwolle (Burgemeester Roelenweg 13\, 3C\, 8021 EV Zwolle Overijssel\, Nederland)
 X-MICROSOFT-CDO-APPT-SEQUENCE:1
-X-MICROSOFT-CDO-BUSYSTATUS:TENTATIVE
-X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
-X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
-X-MICROSOFT-CDO-IMPORTANCE:1
-X-MICROSOFT-CDO-INSTTYPE:0
-X-MICROSOFT-DONOTFORWARDMEETING:FALSE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
-X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Hallo allen\,\n\nNaar aanleiding van onze heidag een startmoment voor ons groepje om na te te denken over het afwegingskader.\nGa er bij deze uitnodiging van uit dat iedereen woensdag in Zwolle is\n\nGroet\nWilfried\n\n________________________________________________________________________________\nMicrosoft Teams-vergadering\nDeelnemen: https://teams.microsoft.com/meet/382696197195370?p=xYLQkDKrKrsiM5IbAD\nVergadering-id: 382 696 197 195 370\nWachtwoordcode: 8sR3gd9S\n________________________________\nHeeft u hulp nodig?<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FJoinTeamsMeeting%3Fomkt%3Dnl-NL&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7C3e850f51cf3a4726c45508df4fb5c8d8%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639317314308530151%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=IWAjv1WSbmlqG%2FxDCC%2FdL9YDBIPiU1hpW5sjHMaBmnw%3D&reserved=0> | Systeemreferentie<https://teams.microsoft.com/l/meetup-join/19%3ameeting_ODQyM2Q0YzYtYWMxNi00OGM5LWE5MTAtNDE0MDViNmFhMGY1%40thread.v2/0?context=%7b%22Tid%22%3a%223fe99b51-e7b8-4586-ac15-d51c0df4d4a4%22%2c%22Oid%22%3a%2202baf3e6-517b-4578-977f-02e98931e9b1%22%7d>\nInbellen via telefoon\n+31 20 258 8508\,\,641351559#<tel:+31202588508\,\,641351559#> Nederland\, Amsterdam\nEen lokaal nummer zoeken<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdialin.teams.cloud.microsoft%2F043d25bb-1959-4402-8a7b-c3a881fc259a%3Fid%3D641351559&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7C3e850f51cf3a4726c45508df4fb5c8d8%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639317314308565098%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Z82Gza8I2ffZFlcCciHHW9J2V2q43t48yc8gZFZPI1Q%3D&reserved=0>\nTelefonische vergadering-id: 641 351 559#\nVoor organisatoren: Vergaderopties<https://teams.microsoft.com/meetingOptions/?organizerId=02baf3e6-517b-4578-977f-02e98931e9b1&tenantId=3fe99b51-e7b8-4586-ac15-d51c0df4d4a4&threadId=19_meeting_ODQyM2Q0YzYtYWMxNi00OGM5LWE5MTAtNDE0MDViNmFhMGY1@thread.v2&messageId=0&language=nl-NL> | Pincode voor inbellen opnieuw instellen<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdialin.teams.cloud.microsoft%2Fusp%2Fpstnconferencing&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7C3e850f51cf3a4726c45508df4fb5c8d8%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639317314308582629%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=UIegM%2FoMhUVIrLeqD2MyKaAeHpe04WW7bQgwfaFSoBQ%3D&reserved=0>\n________________________________________________________________________________\n
-UID:040000008200E00074C5B7101A82E00800000000FCB6A61D9E81DD01000000000000000010000000D1E616337971FE4991721E5E7B52387B
-SUMMARY:overleg afwegingskader
-DTSTART;TZID=W. Europe Standard Time:20261202T150000
-DTEND;TZID=W. Europe Standard Time:20261202T160000
-CLASS:PUBLIC
-PRIORITY:5
-DTSTAMP:20261216T164533Z
-TRANSP:OPAQUE
-STATUS:CONFIRMED
-SEQUENCE:2
-LOCATION:Spreekkamer Zwolle 2 (Zwolle\, NL)
-X-MICROSOFT-CDO-APPT-SEQUENCE:2
 X-MICROSOFT-CDO-BUSYSTATUS:TENTATIVE
 X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
 X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
@@ -617,13 +545,37 @@ DTSTART;TZID=W. Europe Standard Time:20261202T150000
 DTEND;TZID=W. Europe Standard Time:20261202T160000
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 SEQUENCE:1
 LOCATION:
 X-MICROSOFT-CDO-APPT-SEQUENCE:1
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:0
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Hallo allen\,\n\nNaar aanleiding van onze heidag een startmoment voor ons groepje om na te te denken over het afwegingskader.\nGa er bij deze uitnodiging van uit dat iedereen woensdag in Zwolle is\n\nGroet\nWilfried\n\n________________________________________________________________________________\nMicrosoft Teams-vergadering\nDeelnemen: https://teams.microsoft.com/meet/382696197195370?p=xYLQkDKrKrsiM5IbAD\nVergadering-id: 382 696 197 195 370\nWachtwoordcode: 8sR3gd9S\n________________________________\nHeeft u hulp nodig?<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FJoinTeamsMeeting%3Fomkt%3Dnl-NL&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7C3e850f51cf3a4726c45508df4fb5c8d8%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639317314308530151%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=IWAjv1WSbmlqG%2FxDCC%2FdL9YDBIPiU1hpW5sjHMaBmnw%3D&reserved=0> | Systeemreferentie<https://teams.microsoft.com/l/meetup-join/19%3ameeting_ODQyM2Q0YzYtYWMxNi00OGM5LWE5MTAtNDE0MDViNmFhMGY1%40thread.v2/0?context=%7b%22Tid%22%3a%223fe99b51-e7b8-4586-ac15-d51c0df4d4a4%22%2c%22Oid%22%3a%2202baf3e6-517b-4578-977f-02e98931e9b1%22%7d>\nInbellen via telefoon\n+31 20 258 8508\,\,641351559#<tel:+31202588508\,\,641351559#> Nederland\, Amsterdam\nEen lokaal nummer zoeken<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdialin.teams.cloud.microsoft%2F043d25bb-1959-4402-8a7b-c3a881fc259a%3Fid%3D641351559&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7C3e850f51cf3a4726c45508df4fb5c8d8%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639317314308565098%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=Z82Gza8I2ffZFlcCciHHW9J2V2q43t48yc8gZFZPI1Q%3D&reserved=0>\nTelefonische vergadering-id: 641 351 559#\nVoor organisatoren: Vergaderopties<https://teams.microsoft.com/meetingOptions/?organizerId=02baf3e6-517b-4578-977f-02e98931e9b1&tenantId=3fe99b51-e7b8-4586-ac15-d51c0df4d4a4&threadId=19_meeting_ODQyM2Q0YzYtYWMxNi00OGM5LWE5MTAtNDE0MDViNmFhMGY1@thread.v2&messageId=0&language=nl-NL> | Pincode voor inbellen opnieuw instellen<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdialin.teams.cloud.microsoft%2Fusp%2Fpstnconferencing&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7C3e850f51cf3a4726c45508df4fb5c8d8%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639317314308582629%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=UIegM%2FoMhUVIrLeqD2MyKaAeHpe04WW7bQgwfaFSoBQ%3D&reserved=0>\n________________________________________________________________________________\n
+UID:040000008200E00074C5B7101A82E00800000000FCB6A61D9E81DD01000000000000000010000000D1E616337971FE4991721E5E7B52387B
+SUMMARY:overleg afwegingskader
+DTSTART;TZID=W. Europe Standard Time:20261202T150000
+DTEND;TZID=W. Europe Standard Time:20261202T160000
+CLASS:PUBLIC
+PRIORITY:5
+DTSTAMP:20261216T234747Z
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+SEQUENCE:2
+LOCATION:Spreekkamer Zwolle 2 (Zwolle\, NL)
+X-MICROSOFT-CDO-APPT-SEQUENCE:2
+X-MICROSOFT-CDO-BUSYSTATUS:TENTATIVE
 X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
 X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
 X-MICROSOFT-CDO-IMPORTANCE:1
@@ -642,7 +594,7 @@ DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 SEQUENCE:2
@@ -667,7 +619,7 @@ DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 SEQUENCE:12
@@ -692,13 +644,38 @@ DTSTART;TZID=W. Europe Standard Time:20261209T090000
 DTEND;TZID=W. Europe Standard Time:20261209T093000
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 SEQUENCE:3
 LOCATION:Microsoft Teams-vergadering
 X-MICROSOFT-CDO-APPT-SEQUENCE:3
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:3
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n________________________________________________________________________________\nMicrosoft Teams Heeft u hulp nodig?<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FJoinTeamsMeeting%3Fomkt%3Dnl-NL&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7C5f790770e1944321733908de75fff2fb%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639077939312218073%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=wQ%2FydIZ9KTWLz3JdBx2B9kMhEd%2FOvgN3r%2F518zumKL8%3D&reserved=0>\nNu deelnemen aan de vergadering<https://teams.microsoft.com/l/meetup-join/19%3ameeting_ODMxZTE5MjYtMzMxNS00YjJhLTllZjQtMDgyNjc0MTIzMTNk%40thread.v2/0?context=%7b%22Tid%22%3a%223fe99b51-e7b8-4586-ac15-d51c0df4d4a4%22%2c%22Oid%22%3a%22f86e2f98-b5bf-4640-8742-69755b918518%22%7d>\nVergadering-id: 357 032 760 908\nWachtwoordcode: WN2SP7Yw\n________________________________\nInbellen via telefoon\n+31 20 258 8508\,\,963212989#<tel:+31202588508\,\,963212989> Nederland\, Amsterdam\nEen lokaal nummer zoeken<https://dialin.teams.microsoft.com/043d25bb-1959-4402-8a7b-c3a881fc259a?id=963212989>\nTelefonische vergadering-id: 963 212 989#\nVoor organisatoren: Vergaderopties<https://teams.microsoft.com/meetingOptions/?organizerId=f86e2f98-b5bf-4640-8742-69755b918518&tenantId=3fe99b51-e7b8-4586-ac15-d51c0df4d4a4&threadId=19_meeting_ODMxZTE5MjYtMzMxNS00YjJhLTllZjQtMDgyNjc0MTIzMTNk@thread.v2&messageId=0&language=nl-NL> | Pincode voor inbellen opnieuw instellen<https://dialin.teams.microsoft.com/usp/pstnconferencing>\n________________________________________________________________________________\n\n
+UID:040000008200E00074C5B7101A82E00800000000D03154B023ADDB010000000000000000100000006681A4E8E7A08E4CB9C4D91D196D92B8
+RECURRENCE-ID;TZID=W. Europe Standard Time:20261209T103000
+SUMMARY:Teamoverleg Wyzer Advies Ruimte
+DTSTART;TZID=W. Europe Standard Time:20261209T103000
+DTEND;TZID=W. Europe Standard Time:20261209T120000
+CLASS:PUBLIC
+PRIORITY:5
+DTSTAMP:20261216T234747Z
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+SEQUENCE:12
+LOCATION:Afhankelijk van locatie team\; Kantoor NewPublic
+X-MICROSOFT-CDO-APPT-SEQUENCE:12
+X-MICROSOFT-CDO-BUSYSTATUS:TENTATIVE
 X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
 X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
 X-MICROSOFT-CDO-IMPORTANCE:1
@@ -717,7 +694,7 @@ DTSTART;TZID=W. Europe Standard Time:20261209T103000
 DTEND;TZID=W. Europe Standard Time:20261209T120000
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 SEQUENCE:12
@@ -734,31 +711,6 @@ X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
 X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:\n________________________________________________________________________________\nMicrosoft Teams Heeft u hulp nodig?<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FJoinTeamsMeeting%3Fomkt%3Dnl-NL&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7C5f790770e1944321733908de75fff2fb%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639077939312218073%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=wQ%2FydIZ9KTWLz3JdBx2B9kMhEd%2FOvgN3r%2F518zumKL8%3D&reserved=0>\nNu deelnemen aan de vergadering<https://teams.microsoft.com/l/meetup-join/19%3ameeting_ODMxZTE5MjYtMzMxNS00YjJhLTllZjQtMDgyNjc0MTIzMTNk%40thread.v2/0?context=%7b%22Tid%22%3a%223fe99b51-e7b8-4586-ac15-d51c0df4d4a4%22%2c%22Oid%22%3a%22f86e2f98-b5bf-4640-8742-69755b918518%22%7d>\nVergadering-id: 357 032 760 908\nWachtwoordcode: WN2SP7Yw\n________________________________\nInbellen via telefoon\n+31 20 258 8508\,\,963212989#<tel:+31202588508\,\,963212989> Nederland\, Amsterdam\nEen lokaal nummer zoeken<https://dialin.teams.microsoft.com/043d25bb-1959-4402-8a7b-c3a881fc259a?id=963212989>\nTelefonische vergadering-id: 963 212 989#\nVoor organisatoren: Vergaderopties<https://teams.microsoft.com/meetingOptions/?organizerId=f86e2f98-b5bf-4640-8742-69755b918518&tenantId=3fe99b51-e7b8-4586-ac15-d51c0df4d4a4&threadId=19_meeting_ODMxZTE5MjYtMzMxNS00YjJhLTllZjQtMDgyNjc0MTIzMTNk@thread.v2&messageId=0&language=nl-NL> | Pincode voor inbellen opnieuw instellen<https://dialin.teams.microsoft.com/usp/pstnconferencing>\n________________________________________________________________________________\n\n
-UID:040000008200E00074C5B7101A82E00800000000D03154B023ADDB010000000000000000100000006681A4E8E7A08E4CB9C4D91D196D92B8
-RECURRENCE-ID;TZID=W. Europe Standard Time:20261209T103000
-SUMMARY:Teamoverleg Wyzer Advies Ruimte
-DTSTART;TZID=W. Europe Standard Time:20261209T103000
-DTEND;TZID=W. Europe Standard Time:20261209T120000
-CLASS:PUBLIC
-PRIORITY:5
-DTSTAMP:20261216T164533Z
-TRANSP:OPAQUE
-STATUS:CONFIRMED
-SEQUENCE:12
-LOCATION:Afhankelijk van locatie team\; Kantoor NewPublic
-X-MICROSOFT-CDO-APPT-SEQUENCE:12
-X-MICROSOFT-CDO-BUSYSTATUS:TENTATIVE
-X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
-X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
-X-MICROSOFT-CDO-IMPORTANCE:1
-X-MICROSOFT-CDO-INSTTYPE:3
-X-MICROSOFT-DONOTFORWARDMEETING:FALSE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
-X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:\n
 UID:040000008200E00074C5B7101A82E008000000000BF573B4E10EDD0100000000000000001000000011FF3617E1DD004FB64D12D596C90944
 RECURRENCE-ID;TZID=W. Europe Standard Time:20261216T000000
@@ -767,7 +719,7 @@ DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 SEQUENCE:7
@@ -792,7 +744,7 @@ DTSTART;TZID=W. Europe Standard Time:20261216T103000
 DTEND;TZID=W. Europe Standard Time:20261216T120000
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 SEQUENCE:3
@@ -817,7 +769,7 @@ DTSTART;TZID=W. Europe Standard Time:20261218T140000
 DTEND;TZID=W. Europe Standard Time:20261218T144500
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 SEQUENCE:2
@@ -842,7 +794,7 @@ DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 SEQUENCE:10
@@ -867,7 +819,7 @@ DTSTART;TZID=W. Europe Standard Time:20261223T090000
 DTEND;TZID=W. Europe Standard Time:20261223T093000
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 SEQUENCE:1
@@ -884,56 +836,6 @@ X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
 X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:\n________________________________________________________________________________\nMicrosoft Teams-vergadering\nDeelnemen: https://teams.microsoft.com/meet/3423728833383203?p=JHq2a4JuEvkDXHRJWO\nVergadering-id: 342 372 883 338 320 3\nWachtwoordcode: 5x64JU2M\n________________________________\nHeeft u hulp nodig?<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FJoinTeamsMeeting%3Fomkt%3Dnl-NL&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7Cc897e4c075b145234ccb08df4c69209f%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639313686525989728%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=QhBmswK0aqYmycmR5ksG6XwUTQQRJuRLwFBdfs6l0ac%3D&reserved=0> | Systeemreferentie<https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZTMzMzJmOWItMjkyZi00NjgwLTg3YWEtZDRhZGUzZTdhNjY2%40thread.v2/0?context=%7b%22Tid%22%3a%223fe99b51-e7b8-4586-ac15-d51c0df4d4a4%22%2c%22Oid%22%3a%22566109d8-2392-4aee-8477-e9bc8d51ce36%22%7d>\nVoor organisatoren: Vergaderopties<https://teams.microsoft.com/meetingOptions/?organizerId=566109d8-2392-4aee-8477-e9bc8d51ce36&tenantId=3fe99b51-e7b8-4586-ac15-d51c0df4d4a4&threadId=19_meeting_ZTMzMzJmOWItMjkyZi00NjgwLTg3YWEtZDRhZGUzZTdhNjY2@thread.v2&messageId=0&language=nl-NL>\n________________________________________________________________________________\n\n
-UID:040000008200E00074C5B7101A82E008000000004DD507DF517EDD01000000000000000010000000EB6A3093F0355844B4096C19B26E6F5D
-RECURRENCE-ID;TZID=W. Europe Standard Time:20261223T103000
-SUMMARY:Themagroep Duurzaamheid
-DTSTART;TZID=W. Europe Standard Time:20261223T103000
-DTEND;TZID=W. Europe Standard Time:20261223T120000
-CLASS:PUBLIC
-PRIORITY:5
-DTSTAMP:20261216T164533Z
-TRANSP:OPAQUE
-STATUS:CONFIRMED
-SEQUENCE:2
-LOCATION:Microsoft Teams-vergadering
-X-MICROSOFT-CDO-APPT-SEQUENCE:2
-X-MICROSOFT-CDO-BUSYSTATUS:TENTATIVE
-X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
-X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
-X-MICROSOFT-CDO-IMPORTANCE:1
-X-MICROSOFT-CDO-INSTTYPE:3
-X-MICROSOFT-DONOTFORWARDMEETING:FALSE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
-X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:\n________________________________________________________________________________\nMicrosoft Teams-vergadering\nDeelnemen: https://teams.microsoft.com/meet/3423728833383203?p=JHq2a4JuEvkDXHRJWO\nVergadering-id: 342 372 883 338 320 3\nWachtwoordcode: 5x64JU2M\n________________________________\nHeeft u hulp nodig?<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FJoinTeamsMeeting%3Fomkt%3Dnl-NL&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7Cc897e4c075b145234ccb08df4c69209f%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639313686525989728%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=QhBmswK0aqYmycmR5ksG6XwUTQQRJuRLwFBdfs6l0ac%3D&reserved=0> | Systeemreferentie<https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZTMzMzJmOWItMjkyZi00NjgwLTg3YWEtZDRhZGUzZTdhNjY2%40thread.v2/0?context=%7b%22Tid%22%3a%223fe99b51-e7b8-4586-ac15-d51c0df4d4a4%22%2c%22Oid%22%3a%22566109d8-2392-4aee-8477-e9bc8d51ce36%22%7d>\nVoor organisatoren: Vergaderopties<https://teams.microsoft.com/meetingOptions/?organizerId=566109d8-2392-4aee-8477-e9bc8d51ce36&tenantId=3fe99b51-e7b8-4586-ac15-d51c0df4d4a4&threadId=19_meeting_ZTMzMzJmOWItMjkyZi00NjgwLTg3YWEtZDRhZGUzZTdhNjY2@thread.v2&messageId=0&language=nl-NL>\n________________________________________________________________________________\n\n
-RRULE:FREQ=WEEKLY;UNTIL=20270609T083000Z;INTERVAL=4;BYDAY=WE;WKST=SU
-UID:040000008200E00074C5B7101A82E008000000004DD507DF517EDD01000000000000000010000000EB6A3093F0355844B4096C19B26E6F5D
-SUMMARY:Themagroep Duurzaamheid
-DTSTART;TZID=W. Europe Standard Time:20261223T103000
-DTEND;TZID=W. Europe Standard Time:20261223T120000
-CLASS:PUBLIC
-PRIORITY:5
-DTSTAMP:20261216T164533Z
-TRANSP:OPAQUE
-STATUS:CONFIRMED
-SEQUENCE:2
-LOCATION:Microsoft Teams-vergadering
-X-MICROSOFT-CDO-APPT-SEQUENCE:2
-X-MICROSOFT-CDO-BUSYSTATUS:TENTATIVE
-X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
-X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
-X-MICROSOFT-CDO-IMPORTANCE:1
-X-MICROSOFT-CDO-INSTTYPE:1
-X-MICROSOFT-DONOTFORWARDMEETING:FALSE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
-X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:\n________________________________________________________________________________\nMicrosoft Teams-vergadering\nDeelnemen: https://teams.microsoft.com/meet/316202860563136?p=kvftU0VzYHN3vwSvno\nVergadering-id: 316 202 860 563 136\nWachtwoordcode: aY3pt7EA\n________________________________\nHeeft u hulp nodig?<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FJoinTeamsMeeting%3Fomkt%3Dnl-NL&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7C0cf089ccb1304cace6c908df4c68e6a2%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639313685553097374%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=UNKJxb7Cs9Dykg%2FDPboeWPZnFHXK2KSFLUexQvX1VK4%3D&reserved=0> | Systeemreferentie<https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZmY0YjUwOTMtZDRiMi00MmUzLWFiNTUtNGE0ZGNkNTYzYTM1%40thread.v2/0?context=%7b%22Tid%22%3a%223fe99b51-e7b8-4586-ac15-d51c0df4d4a4%22%2c%22Oid%22%3a%22527d212c-68f3-4f4c-b126-bda8f199c4e1%22%7d>\nInbellen via telefoon\n+32 50 89 17 84\,\,823700785#<tel:+3250891784\,\,823700785> België\, Brugge\nEen lokaal nummer zoeken<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdialin.teams.cloud.microsoft%2F043d25bb-1959-4402-8a7b-c3a881fc259a%3Fid%3D823700785&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7C0cf089ccb1304cace6c908df4c68e6a2%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639313685553118652%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=GY1%2F%2BrVuZN0EP%2F8%2Fr6zciDJeBXyWxLK2DpZrja6valg%3D&reserved=0>\nTelefonische vergadering-id: 823 700 785#\nVoor organisatoren: Vergaderopties<https://teams.microsoft.com/meetingOptions/?organizerId=527d212c-68f3-4f4c-b126-bda8f199c4e1&tenantId=3fe99b51-e7b8-4586-ac15-d51c0df4d4a4&threadId=19_meeting_ZmY0YjUwOTMtZDRiMi00MmUzLWFiNTUtNGE0ZGNkNTYzYTM1@thread.v2&messageId=0&language=nl-NL> | Pincode voor inbellen opnieuw instellen<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdialin.teams.cloud.microsoft%2Fusp%2Fpstnconferencing&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7C0cf089ccb1304cace6c908df4c68e6a2%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639313685553130492%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=KhBvFLHGoGHWB1ES6lu%2FJhYIYWuRwzUPUU0y7u3iWcg%3D&reserved=0>\n________________________________________________________________________________\n\n
 UID:040000008200E00074C5B7101A82E0080000000030F3F70E5A7EDD0100000000000000001000000028624E58A41D2346B92D998E611098EE
 SUMMARY:Geannuleerd: Themagroep Duurzaamheid
@@ -941,7 +843,7 @@ DTSTART;TZID=W. Europe Standard Time:20261223T103000
 DTEND;TZID=W. Europe Standard Time:20261223T120000
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 SEQUENCE:1
@@ -958,6 +860,56 @@ X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
 X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:\n________________________________________________________________________________\nMicrosoft Teams-vergadering\nDeelnemen: https://teams.microsoft.com/meet/3423728833383203?p=JHq2a4JuEvkDXHRJWO\nVergadering-id: 342 372 883 338 320 3\nWachtwoordcode: 5x64JU2M\n________________________________\nHeeft u hulp nodig?<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FJoinTeamsMeeting%3Fomkt%3Dnl-NL&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7Cc897e4c075b145234ccb08df4c69209f%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639313686525989728%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=QhBmswK0aqYmycmR5ksG6XwUTQQRJuRLwFBdfs6l0ac%3D&reserved=0> | Systeemreferentie<https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZTMzMzJmOWItMjkyZi00NjgwLTg3YWEtZDRhZGUzZTdhNjY2%40thread.v2/0?context=%7b%22Tid%22%3a%223fe99b51-e7b8-4586-ac15-d51c0df4d4a4%22%2c%22Oid%22%3a%22566109d8-2392-4aee-8477-e9bc8d51ce36%22%7d>\nVoor organisatoren: Vergaderopties<https://teams.microsoft.com/meetingOptions/?organizerId=566109d8-2392-4aee-8477-e9bc8d51ce36&tenantId=3fe99b51-e7b8-4586-ac15-d51c0df4d4a4&threadId=19_meeting_ZTMzMzJmOWItMjkyZi00NjgwLTg3YWEtZDRhZGUzZTdhNjY2@thread.v2&messageId=0&language=nl-NL>\n________________________________________________________________________________\n\n
+RRULE:FREQ=WEEKLY;UNTIL=20270609T083000Z;INTERVAL=4;BYDAY=WE;WKST=SU
+UID:040000008200E00074C5B7101A82E008000000004DD507DF517EDD01000000000000000010000000EB6A3093F0355844B4096C19B26E6F5D
+SUMMARY:Themagroep Duurzaamheid
+DTSTART;TZID=W. Europe Standard Time:20261223T103000
+DTEND;TZID=W. Europe Standard Time:20261223T120000
+CLASS:PUBLIC
+PRIORITY:5
+DTSTAMP:20261216T234747Z
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+SEQUENCE:2
+LOCATION:Microsoft Teams-vergadering
+X-MICROSOFT-CDO-APPT-SEQUENCE:2
+X-MICROSOFT-CDO-BUSYSTATUS:TENTATIVE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:1
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:\n________________________________________________________________________________\nMicrosoft Teams-vergadering\nDeelnemen: https://teams.microsoft.com/meet/3423728833383203?p=JHq2a4JuEvkDXHRJWO\nVergadering-id: 342 372 883 338 320 3\nWachtwoordcode: 5x64JU2M\n________________________________\nHeeft u hulp nodig?<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FJoinTeamsMeeting%3Fomkt%3Dnl-NL&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7Cc897e4c075b145234ccb08df4c69209f%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639313686525989728%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=QhBmswK0aqYmycmR5ksG6XwUTQQRJuRLwFBdfs6l0ac%3D&reserved=0> | Systeemreferentie<https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZTMzMzJmOWItMjkyZi00NjgwLTg3YWEtZDRhZGUzZTdhNjY2%40thread.v2/0?context=%7b%22Tid%22%3a%223fe99b51-e7b8-4586-ac15-d51c0df4d4a4%22%2c%22Oid%22%3a%22566109d8-2392-4aee-8477-e9bc8d51ce36%22%7d>\nVoor organisatoren: Vergaderopties<https://teams.microsoft.com/meetingOptions/?organizerId=566109d8-2392-4aee-8477-e9bc8d51ce36&tenantId=3fe99b51-e7b8-4586-ac15-d51c0df4d4a4&threadId=19_meeting_ZTMzMzJmOWItMjkyZi00NjgwLTg3YWEtZDRhZGUzZTdhNjY2@thread.v2&messageId=0&language=nl-NL>\n________________________________________________________________________________\n\n
+UID:040000008200E00074C5B7101A82E008000000004DD507DF517EDD01000000000000000010000000EB6A3093F0355844B4096C19B26E6F5D
+RECURRENCE-ID;TZID=W. Europe Standard Time:20261223T103000
+SUMMARY:Themagroep Duurzaamheid
+DTSTART;TZID=W. Europe Standard Time:20261223T103000
+DTEND;TZID=W. Europe Standard Time:20261223T120000
+CLASS:PUBLIC
+PRIORITY:5
+DTSTAMP:20261216T234747Z
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+SEQUENCE:2
+LOCATION:Microsoft Teams-vergadering
+X-MICROSOFT-CDO-APPT-SEQUENCE:2
+X-MICROSOFT-CDO-BUSYSTATUS:TENTATIVE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:3
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:\n
 UID:040000008200E00074C5B7101A82E008000000000BF573B4E10EDD0100000000000000001000000011FF3617E1DD004FB64D12D596C90944
 RECURRENCE-ID;TZID=W. Europe Standard Time:20261230T000000
@@ -966,7 +918,7 @@ DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 SEQUENCE:7
@@ -983,31 +935,6 @@ X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
 X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Wijziging 29/10/2026: Thuiskomdag wordt verplaatst naar kantoor Zwolle in plaats van kantoor Utrecht. Dit omdat de Adviseurs deze dag in Zwolle werken.\n\nHi allen\,\nVanaf september starten we weer met de thuiskomdagen. Tijdens deze dagen werken alle collega’s gezamenlijk op kantoor\, afwisselend in Utrecht en Zwolle. In het vergaderverzoek staat vermeld op welke locatie de thuiskomdag plaatsvindt.\nDe precieze invulling van de dag volgt per keer. Centraal staan elkaar ontmoeten\, kennis delen en samenwerken. We rekenen op jullie aanwezigheid en maken er samen waardevolle en gezellige dagen van!\n\n\n________________________________________________________________________________\nMicrosoft Teams-vergadering\nDeelnemen: https://teams.microsoft.com/meet/338581862255134?p=wYvEiKohNIvCvAPR85\nVergadering-id: 338 581 862 255 134\nWachtwoordcode: Xe6Zv9Xq\n________________________________\nHeeft u hulp nodig?<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FJoinTeamsMeeting%3Fomkt%3Dnl-NL&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7Cf86989336d29413e511908df35b5049f%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639288723729870642%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=X3LUBeSBcO5cgXqxLXZyzY6Cqr8NdLNXdwnN%2BCaZEd0%3D&reserved=0> | Systeemreferentie<https://teams.microsoft.com/l/meetup-join/19%3ameeting_YTQ4NDk3MDUtZTE3Mi00MDQ2LTlhNWQtZmUwMmFjNWY4MTBh%40thread.v2/0?context=%7b%22Tid%22%3a%223fe99b51-e7b8-4586-ac15-d51c0df4d4a4%22%2c%22Oid%22%3a%228c510f46-1a0c-4d45-a431-9108e410b1c0%22%7d>\nInbellen via telefoon\n+31 20 258 8508\,\,703632551#<tel:+31202588508\,\,703632551#> Nederland\, Amsterdam\nEen lokaal nummer zoeken<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdialin.teams.cloud.microsoft%2F043d25bb-1959-4402-8a7b-c3a881fc259a%3Fid%3D703632551&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7Cf86989336d29413e511908df35b5049f%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639288723729886558%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=ir%2FXYeWkb26OO%2F%2BHC8CEMyiOcf7Kp4y3OVuhho%2FOeI8%3D&reserved=0>\nTelefonische vergadering-id: 703 632 551#\nVoor organisatoren: Vergaderopties<https://teams.microsoft.com/meetingOptions/?organizerId=8c510f46-1a0c-4d45-a431-9108e410b1c0&tenantId=3fe99b51-e7b8-4586-ac15-d51c0df4d4a4&threadId=19_meeting_YTQ4NDk3MDUtZTE3Mi00MDQ2LTlhNWQtZmUwMmFjNWY4MTBh@thread.v2&messageId=0&language=nl-NL> | Pincode voor inbellen opnieuw instellen<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdialin.teams.cloud.microsoft%2Fusp%2Fpstnconferencing&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7Cf86989336d29413e511908df35b5049f%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639288723729896868%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=4B0WBD8tHFqHitUjLcg4jkCWAoOZfmjjcn8q3y7RKAk%3D&reserved=0>\n________________________________________________________________________________\n
-RRULE:FREQ=MONTHLY;UNTIL=20270505T070000Z;INTERVAL=2;BYDAY=1WE
-UID:040000008200E00074C5B7101A82E008000000007ADB1908781ADD0100000000000000001000000097CD7B0398856741A346E0BC8417CCFE
-SUMMARY:Thuiskomdag
-DTSTART;TZID=W. Europe Standard Time:20270106T090000
-DTEND;TZID=W. Europe Standard Time:20270106T170000
-CLASS:PUBLIC
-PRIORITY:5
-DTSTAMP:20261216T164533Z
-TRANSP:OPAQUE
-STATUS:CONFIRMED
-SEQUENCE:4
-LOCATION:Kantoor Zwolle
-X-MICROSOFT-CDO-APPT-SEQUENCE:4
-X-MICROSOFT-CDO-BUSYSTATUS:TENTATIVE
-X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
-X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
-X-MICROSOFT-CDO-IMPORTANCE:1
-X-MICROSOFT-CDO-INSTTYPE:1
-X-MICROSOFT-DONOTFORWARDMEETING:FALSE
-X-MICROSOFT-DISALLOW-COUNTER:FALSE
-X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
-X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Dag allen\,\n\nDe editie van 6 januari wordt geannuleerd in verband met de kerstvakantie. De volgende editie zal dus weer begin februari zijn.\n\nGroet\,\nSimone\n
 UID:040000008200E00074C5B7101A82E008000000007ADB1908781ADD0100000000000000001000000097CD7B0398856741A346E0BC8417CCFE
 RECURRENCE-ID;TZID=W. Europe Standard Time:20270106T090000
@@ -1016,7 +943,7 @@ DTSTART;TZID=W. Europe Standard Time:20270106T090000
 DTEND;TZID=W. Europe Standard Time:20270106T170000
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 SEQUENCE:16
@@ -1033,6 +960,31 @@ X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
 X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
 END:VEVENT
 BEGIN:VEVENT
+DESCRIPTION:Wijziging 29/10/2026: Thuiskomdag wordt verplaatst naar kantoor Zwolle in plaats van kantoor Utrecht. Dit omdat de Adviseurs deze dag in Zwolle werken.\n\nHi allen\,\nVanaf september starten we weer met de thuiskomdagen. Tijdens deze dagen werken alle collega’s gezamenlijk op kantoor\, afwisselend in Utrecht en Zwolle. In het vergaderverzoek staat vermeld op welke locatie de thuiskomdag plaatsvindt.\nDe precieze invulling van de dag volgt per keer. Centraal staan elkaar ontmoeten\, kennis delen en samenwerken. We rekenen op jullie aanwezigheid en maken er samen waardevolle en gezellige dagen van!\n\n\n________________________________________________________________________________\nMicrosoft Teams-vergadering\nDeelnemen: https://teams.microsoft.com/meet/338581862255134?p=wYvEiKohNIvCvAPR85\nVergadering-id: 338 581 862 255 134\nWachtwoordcode: Xe6Zv9Xq\n________________________________\nHeeft u hulp nodig?<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FJoinTeamsMeeting%3Fomkt%3Dnl-NL&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7Cf86989336d29413e511908df35b5049f%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639288723729870642%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=X3LUBeSBcO5cgXqxLXZyzY6Cqr8NdLNXdwnN%2BCaZEd0%3D&reserved=0> | Systeemreferentie<https://teams.microsoft.com/l/meetup-join/19%3ameeting_YTQ4NDk3MDUtZTE3Mi00MDQ2LTlhNWQtZmUwMmFjNWY4MTBh%40thread.v2/0?context=%7b%22Tid%22%3a%223fe99b51-e7b8-4586-ac15-d51c0df4d4a4%22%2c%22Oid%22%3a%228c510f46-1a0c-4d45-a431-9108e410b1c0%22%7d>\nInbellen via telefoon\n+31 20 258 8508\,\,703632551#<tel:+31202588508\,\,703632551#> Nederland\, Amsterdam\nEen lokaal nummer zoeken<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdialin.teams.cloud.microsoft%2F043d25bb-1959-4402-8a7b-c3a881fc259a%3Fid%3D703632551&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7Cf86989336d29413e511908df35b5049f%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639288723729886558%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=ir%2FXYeWkb26OO%2F%2BHC8CEMyiOcf7Kp4y3OVuhho%2FOeI8%3D&reserved=0>\nTelefonische vergadering-id: 703 632 551#\nVoor organisatoren: Vergaderopties<https://teams.microsoft.com/meetingOptions/?organizerId=8c510f46-1a0c-4d45-a431-9108e410b1c0&tenantId=3fe99b51-e7b8-4586-ac15-d51c0df4d4a4&threadId=19_meeting_YTQ4NDk3MDUtZTE3Mi00MDQ2LTlhNWQtZmUwMmFjNWY4MTBh@thread.v2&messageId=0&language=nl-NL> | Pincode voor inbellen opnieuw instellen<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdialin.teams.cloud.microsoft%2Fusp%2Fpstnconferencing&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7Cf86989336d29413e511908df35b5049f%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639288723729896868%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=4B0WBD8tHFqHitUjLcg4jkCWAoOZfmjjcn8q3y7RKAk%3D&reserved=0>\n________________________________________________________________________________\n
+RRULE:FREQ=MONTHLY;UNTIL=20270505T070000Z;INTERVAL=2;BYDAY=1WE
+UID:040000008200E00074C5B7101A82E008000000007ADB1908781ADD0100000000000000001000000097CD7B0398856741A346E0BC8417CCFE
+SUMMARY:Thuiskomdag
+DTSTART;TZID=W. Europe Standard Time:20270106T090000
+DTEND;TZID=W. Europe Standard Time:20270106T170000
+CLASS:PUBLIC
+PRIORITY:5
+DTSTAMP:20261216T234747Z
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+SEQUENCE:4
+LOCATION:Kantoor Zwolle
+X-MICROSOFT-CDO-APPT-SEQUENCE:4
+X-MICROSOFT-CDO-BUSYSTATUS:TENTATIVE
+X-MICROSOFT-CDO-INTENDEDSTATUS:BUSY
+X-MICROSOFT-CDO-ALLDAYEVENT:FALSE
+X-MICROSOFT-CDO-IMPORTANCE:1
+X-MICROSOFT-CDO-INSTTYPE:1
+X-MICROSOFT-DONOTFORWARDMEETING:FALSE
+X-MICROSOFT-DISALLOW-COUNTER:FALSE
+X-MICROSOFT-REQUESTEDATTENDANCEMODE:DEFAULT
+X-MICROSOFT-ISRESPONSEREQUESTED:FALSE
+END:VEVENT
+BEGIN:VEVENT
 DESCRIPTION:Hi allen\,\nVanaf september starten we weer met de thuiskomdagen. Tijdens deze dagen werken alle collega’s gezamenlijk op kantoor\, afwisselend in Utrecht en Zwolle. In het vergaderverzoek staat vermeld op welke locatie de thuiskomdag plaatsvindt.\nDe precieze invulling van de dag volgt per keer. Centraal staan elkaar ontmoeten\, kennis delen en samenwerken. We rekenen op jullie aanwezigheid en maken er samen waardevolle en gezellige dagen van!\n\n\n________________________________________________________________________________\nMicrosoft Teams-vergadering\nDeelnemen: https://teams.microsoft.com/meet/391394889405743?p=8aWQVldJ7SVoQkpdm1\nVergadering-id: 391 394 889 405 743\nWachtwoordcode: 5v4EK2Rz\n________________________________\nHeeft u hulp nodig?<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Faka.ms%2FJoinTeamsMeeting%3Fomkt%3Dnl-NL&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7Cbbc623449db74c14cbba08dee88f6774%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639203899770206285%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=lflt5S2bVQ6F9%2BFydriQNPmwOMnV%2FrPmy3J%2B1IospmE%3D&reserved=0> | Systeemreferentie<https://teams.microsoft.com/l/meetup-join/19%3ameeting_NDQxOTg5OGYtZDQxYy00YmViLTk1NjItMTYwNTM2ODljYjIx%40thread.v2/0?context=%7b%22Tid%22%3a%223fe99b51-e7b8-4586-ac15-d51c0df4d4a4%22%2c%22Oid%22%3a%228c510f46-1a0c-4d45-a431-9108e410b1c0%22%7d>\nInbellen via telefoon\n+31 20 258 8508\,\,491394896#<tel:+31202588508\,\,491394896#> Nederland\, Amsterdam\nEen lokaal nummer zoeken<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdialin.teams.cloud.microsoft%2F043d25bb-1959-4402-8a7b-c3a881fc259a%3Fid%3D491394896&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7Cbbc623449db74c14cbba08dee88f6774%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639203899770270374%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=7xdBm80OV1glWj7Oh63rwY%2BOWTcyS%2BnrdVRfX8UDBkk%3D&reserved=0>\nTelefonische vergadering-id: 491 394 896#\nVoor organisatoren: Vergaderopties<https://teams.microsoft.com/meetingOptions/?organizerId=8c510f46-1a0c-4d45-a431-9108e410b1c0&tenantId=3fe99b51-e7b8-4586-ac15-d51c0df4d4a4&threadId=19_meeting_NDQxOTg5OGYtZDQxYy00YmViLTk1NjItMTYwNTM2ODljYjIx@thread.v2&messageId=0&language=nl-NL> | Pincode voor inbellen opnieuw instellen<https://eur02.safelinks.protection.outlook.com/?url=https%3A%2F%2Fdialin.teams.cloud.microsoft%2Fusp%2Fpstnconferencing&data=05%7C02%7Cfvdhoven%40Wyzer.nl%7Cbbc623449db74c14cbba08dee88f6774%7C3fe99b51e7b84586ac15d51c0df4d4a4%7C0%7C0%7C639203899770326881%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=RlEvgM3MjPa1Cs3l5qdSaLkuk%2BylUBUpbIpE2BnP9ig%3D&reserved=0>\n________________________________________________________________________________\n
 UID:040000008200E00074C5B7101A82E008000000002D0D8E41781ADD01000000000000000010000000FB99E58FEEB0934FA1FE56EFCEC77E2C
 RECURRENCE-ID;TZID=W. Europe Standard Time:20270203T090000
@@ -1041,7 +993,7 @@ DTSTART;TZID=W. Europe Standard Time:20270203T090000
 DTEND;TZID=W. Europe Standard Time:20270203T170000
 CLASS:PUBLIC
 PRIORITY:5
-DTSTAMP:20261216T164533Z
+DTSTAMP:20261216T234747Z
 TRANSP:OPAQUE
 STATUS:CONFIRMED
 SEQUENCE:11
